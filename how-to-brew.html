@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How to Brew – Coffee101</title>
+  <meta name="description" content="Coffee101's rewritten editorial guide to brewing great coffee at home, with the core skills that matter across all brewing methods." />
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&f[]=boska@400,500,700&display=swap" rel="stylesheet">
+  <style>
+    :root,[data-theme="light"]{--text-xs:clamp(.75rem,.7rem + .25vw,.875rem);--text-sm:clamp(.875rem,.8rem + .35vw,1rem);--text-base:clamp(1rem,.95rem + .25vw,1.125rem);--text-lg:clamp(1.125rem,1rem + .75vw,1.5rem);--text-xl:clamp(1.5rem,1.2rem + 1.25vw,2.25rem);--text-2xl:clamp(2rem,1.2rem + 2.5vw,3.5rem);--color-bg:#FAF7F2;--color-surface:#F5EFE6;--color-surface-2:#EDE0D0;--color-border:#d7d0c8;--color-text:#1C1008;--color-text-muted:#6B5E51;--color-primary:#C07A2A;--color-primary-hover:#6e3b1b;--color-accent:#F5E6CC;--color-inverse:#FAF7F2;--radius-md:.8rem;--radius-lg:1.1rem;--radius-xl:1.6rem;--shadow-sm:0 2px 8px rgba(25,20,15,.05);--shadow-lg:0 18px 40px rgba(25,20,15,.08);--font-body:'Satoshi',Inter,sans-serif;--font-display:'Boska',Georgia,serif;--content:1180px}
+    [data-theme="dark"]{--color-bg:#1A1410;--color-surface:#221C17;--color-surface-2:#2B231B;--color-border:#413832;--color-text:#EDE0D0;--color-text-muted:#B0A090;--color-primary:#D4933C;--color-primary-hover:#e4b88d;--color-accent:#3D2A14;--color-inverse:#1A1410;--shadow-sm:0 2px 8px rgba(0,0,0,.18);--shadow-lg:0 18px 40px rgba(0,0,0,.35)}
+    *,:before,:after{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:var(--font-body);font-size:var(--text-base);line-height:1.72;background:var(--color-bg);color:var(--color-text)}img,svg{display:block;max-width:100%;height:auto}a{text-decoration:none;color:inherit}button{font:inherit}p{max-width:72ch}.container{width:min(calc(100% - 2rem),var(--content));margin-inline:auto}.skip{position:absolute;left:-9999px}.skip:focus{left:1rem;top:1rem;padding:.75rem 1rem;border-radius:var(--radius-md);background:var(--color-primary);color:var(--color-inverse);z-index:1000}
+    header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--color-bg) 86%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid color-mix(in srgb,var(--color-text) 10%,transparent)}.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 0}.brand{display:flex;gap:.85rem;align-items:center}.brand-mark{width:44px;height:44px;padding:9px;border-radius:14px;background:var(--color-accent);color:var(--color-primary)}.brand-name strong{display:block}.brand-name span{font-size:var(--text-xs);letter-spacing:.08em;text-transform:uppercase;color:var(--color-text-muted)}.links{display:flex;gap:1rem;align-items:center;flex-wrap:wrap}.links a{font-size:var(--text-sm);color:var(--color-text-muted)}.theme-toggle{width:44px;height:44px;border-radius:999px;border:1px solid color-mix(in srgb,var(--color-text) 12%,transparent);background:var(--color-surface);color:var(--color-text)}
+    .hero{padding:clamp(3rem,7vw,7rem) 0 2rem}.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2rem;align-items:end}.eyebrow{display:inline-flex;padding:.45rem .8rem;border-radius:999px;background:var(--color-accent);color:var(--color-primary);font-size:var(--text-xs);font-weight:700;letter-spacing:.06em;text-transform:uppercase}.hero h1{font:500 var(--text-2xl)/.98 var(--font-display);margin:1rem 0 .9rem;max-width:10ch}.hero .dek{font-size:var(--text-lg);color:var(--color-text-muted);max-width:34ch}.hero-panel{background:linear-gradient(180deg,var(--color-surface),var(--color-surface-2));border:1px solid color-mix(in srgb,var(--color-text) 10%,transparent);border-radius:var(--radius-xl);padding:1.4rem;box-shadow:var(--shadow-lg)}.hero-panel h2{margin:0 0 .75rem;font-size:var(--text-lg)}.hero-panel p{margin:.5rem 0 0;color:var(--color-text-muted)}
+    .overview{padding:0 0 2rem}.overview-grid{display:grid;grid-template-columns:280px minmax(0,1fr);gap:2rem}.toc,.tldr{background:var(--color-surface);border:1px solid color-mix(in srgb,var(--color-text) 10%,transparent);border-radius:var(--radius-lg);padding:1.15rem;box-shadow:var(--shadow-sm)}.toc{position:sticky;top:6rem}.toc h2,.tldr h2{margin:0 0 .75rem;font-size:var(--text-lg)}.toc ol,.tldr ul{margin:0;padding-left:1.15rem;color:var(--color-text-muted)}.toc li+li,.tldr li+li{margin-top:.4rem}.lead{background:var(--color-surface);border:1px solid color-mix(in srgb,var(--color-text) 8%,transparent);border-radius:var(--radius-xl);padding:clamp(1.25rem,3vw,2rem)}.lead p:first-child{margin-top:0}.lead p:last-child{margin-bottom:0}
+    .sections{padding:1rem 0 4rem}.section{padding:2rem 0;border-top:1px solid color-mix(in srgb,var(--color-text) 8%,transparent)}.section:first-child{border-top:0}.section h2{font:500 var(--text-xl)/1.04 var(--font-display);margin:0 0 .9rem}.note{margin:1rem 0 0;padding:1rem 1rem 1rem 1.1rem;border-left:4px solid var(--color-primary);background:color-mix(in srgb,var(--color-accent) 74%,var(--color-surface));border-radius:0 var(--radius-md) var(--radius-md) 0}.note strong{color:var(--color-primary)}.brew-art{width:min(100%,420px);aspect-ratio:1/1;border-radius:50%;margin:2rem auto;background:radial-gradient(circle at 50% 52%, #f3dcc3 0 15%, #e7c9ae 15% 20%, #f6ece0 20% 31%, transparent 31%), linear-gradient(180deg,var(--color-surface),var(--color-surface-2));opacity:.82;box-shadow:inset 0 0 0 18px color-mix(in srgb,var(--color-accent) 60%,transparent), var(--shadow-lg)}
+    footer{padding:2rem 0 3rem;border-top:1px solid color-mix(in srgb,var(--color-text) 8%,transparent);color:var(--color-text-muted)}
+    @media (max-width: 940px){.hero-grid,.overview-grid{grid-template-columns:1fr}.toc{position:static}.links{display:none}}
+  
+    .hero-art{border-radius:var(--radius-xl);overflow:hidden;aspect-ratio:4/3}
+    .hero-art img{width:100%;height:100%;object-fit:contain;display:block}
+    .hero-img-wrap{border-radius:var(--radius-xl);overflow:hidden;margin-bottom:1.25rem;aspect-ratio:4/3}
+    .hero-img-wrap img{width:100%;height:100%;object-fit:contain;display:block}
+    .img-credit{font-size:.7rem;color:var(--color-text-muted);margin-top:.4rem;text-align:right}
+    </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="Coffee101 home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9h10v3a5 5 0 0 1-5 5 5 5 0 0 1-5-5V9Z"></path><path d="M15 11h2a2 2 0 1 1 0 4h-2"></path><path d="M8 4c0 1-1 1.5-1 2.5S8 8 8 9"></path><path d="M11 4c0 1-1 1.5-1 2.5S11 8 11 9"></path></svg></span>
+        <span class="brand-name"><strong>Coffee101</strong><span>Beginner coffee at home</span></span>
+      </a>
+      <nav class="links" aria-label="Primary navigation">
+        <a href="start-here.html">Start here</a>
+        <a href="./what-to-brew.html">What to brew</a>
+        <a href="#tasting">Tasting</a>
+        <a href="#grinding">Grinding</a>
+        <a href="#consistency">Consistency</a>
+      </nav>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch colour theme">◐</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Rewritten editorial version</span>
+          <h1>How to brew coffee at home.</h1>
+          <p class="dek">The Coffee101 beginner’s guide to brewing better coffee, built around the few skills that matter across almost every method.</p>
+        </div>
+        <aside class="hero-panel"><figure class="hero-img-wrap"><img src="images/batch-brewer.jpg" alt="Watercolour illustration of a filter coffee batch brewer" loading="lazy" width="800" height="800"></figure>
+          <h2>The spoiler</h2>
+          <p>Great home coffee is less about complicated recipes and more about tasting well, grinding fresh, being consistent, and learning how to refine what is in the cup.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="overview">
+      <div class="container overview-grid">
+        <aside class="toc">
+          <h2>On this page</h2>
+          <ol>
+            <li><a href="#basics">Why brewing is simpler than it looks</a></li>
+            <li><a href="#tasting">Skill 1: Taste the coffee properly</a></li>
+            <li><a href="#grinding">Skill 2: Grind your own coffee</a></li>
+            <li><a href="#consistency">Skill 3: Measure and repeat</a></li>
+            <li><a href="#recording">Skill 4: Write things down</a></li>
+            <li><a href="#gear">Why skill matters more than gear</a></li>
+          </ol>
+          <div class="tldr" style="margin-top:1rem">
+            <h2>At a glance</h2>
+            <ul>
+              <li>Brew, taste, adjust, repeat.</li>
+              <li>Tasting tells you what needs changing.</li>
+              <li>Grinding fresh improves flavour and control.</li>
+              <li>Scales beat scoops every time.</li>
+              <li>Notes help you repeat a great cup.</li>
+            </ul>
+          </div>
+        </aside>
+        <div class="lead" id="basics">
+          <p>Coffee making is, at heart, simple. You combine coffee with water, then separate the liquid from the grounds so you are left with something you actually want to drink. The complication comes later, when you start caring how good that cup can become.</p>
+          <p>Most brewing advice begins with a specific method and a recipe. There is nothing wrong with that, but it can make coffee seem more fragmented than it really is. Before you disappear into the details of V60s, AeroPresses, Clever Drippers, cafetières, or espresso machines, it helps to understand the few fundamentals that improve coffee across all of them.</p>
+          <div class="note"><strong>Crucial insight:</strong> The reliable way to make better coffee is to brew, taste, refine, and repeat until you get the best cup those beans can give you.</div>
+          <p>If a cup tastes sour, for example, the problem is not simply that your brewer is misbehaving. More often, the coffee is underextracted. Once you can recognise that, you can change what needs changing. That habit of diagnosing and refining is what really moves your coffee forward.</p>
+          <p>In other words, the important skill is not just following a method. It is learning to notice what the cup is telling you, and knowing what sort of adjustment might improve it next time.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sections">
+      <div class="container">
+        <article class="section" id="tasting">
+          <h2>Skill 1: Taste your coffee properly.</h2>
+          <p>This is the most overlooked brewing skill and one of the most important. If you cannot tell what is happening in the cup, you cannot improve it with confidence. Tasting is what lets you recognise whether a brew feels balanced, thin, bitter, sour, muddled, or unexpectedly lovely.</p>
+          <p>It is also why good beans sometimes get blamed unfairly. A coffee can be excellent and still produce a disappointing cup if it has been brewed badly. Before condemning the beans, learn to taste what is actually going on.</p>
+          <div class="note"><strong>Crucial insight:</strong> Great beans, brewed badly, can still taste poor. Tasting helps you identify what needs fixing rather than blaming the coffee automatically.</div>
+        </article>
+
+        <article class="section" id="grinding">
+          <h2>Skill 2: Grind your own coffee.</h2>
+          <p>Grinding fresh matters for two big reasons. First, whole beans keep their flavour far longer than pre-ground coffee. Once coffee is ground, it starts fading fast, and even good storage cannot fully undo that.</p>
+          <p>Second, grinding your own coffee gives you control over grind size. That matters because grind size changes extraction, and extraction changes taste. Being able to adjust the grind means being able to taste what you brewed, refine it, and move closer to the best cup your beans can make.</p>
+        </article>
+
+        <article class="section" id="consistency">
+          <h2>Skill 3: Be consistent enough to learn from your results.</h2>
+          <p>If you are measuring coffee with a scoop, guessing the water, and trusting your memory on the timing, you make it much harder to improve. The problem is not that a scoop can never make a decent cup. The problem is that it makes refinement and repetition needlessly difficult.</p>
+          <p>Scales change that. Weighing the coffee and measuring the water let you make deliberate changes rather than vague ones. It also means that if you brew something excellent, you have a fighting chance of doing it again.</p>
+          <div class="note"><strong>Top tip:</strong> Ditch the scoop, buy a set of coffee scales, and time your brews. It is one of the most useful upgrades a beginner can make.</div>
+        </article>
+
+        <article class="section" id="recording">
+          <h2>Skill 4: Write it down, because memory is unreliable.</h2>
+          <p>If you change the grind, alter the ratio, tweak the timing, and then make a brilliant cup, there is not much point if you cannot remember what you did. A simple note of dose, water, time, and any useful observations makes brewing far easier to refine over time.</p>
+          <p>This does not need to become a laboratory exercise. A few lines are enough. The point is simply to preserve what worked, and to notice what changed when a cup improved or went sideways.</p>
+          <div class="note"><strong>Top tip:</strong> Invest in coffee knowledge and essential skills before buying more coffee kit. Learning to weigh, measure, time, taste, and dial in a simple brewer will serve you now and later if you ever move into espresso.</div>
+        </article>
+
+        <article class="section" id="gear">
+          <h2>Skill beats gear more often than beginners expect.</h2>
+          <p>You do not need expensive equipment to make consistently delicious coffee. Essential skills done well can produce cups that are far better than many people imagine. A simple AeroPress or Clever Dripper, used thoughtfully, can take you a long way.</p>
+          <p>That is why Coffee101 keeps pushing beginners toward straightforward brewers and away from chasing gear too early. Learn how to make excellent coffee with something simple first. Then, if you do decide to go deeper later, you will bring real understanding with you rather than just more equipment.</p>
+          <div class="note"><strong>Top tip:</strong> Coffee101 recommends the Clever Dripper or an AeroPress as particularly good places to start. Both are affordable, both can make excellent coffee, and the AeroPress can even make concentrated coffee that works well in milk drinks.</div>
+          <div class="brew-art" aria-hidden="true"></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>How to Brew page rebuilt in the rewritten editorial Coffee101 style using the content and priorities from the attached PDF.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function(){const btn=document.querySelector('[data-theme-toggle]');const root=document.documentElement;let mode=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';root.setAttribute('data-theme',mode);btn.addEventListener('click',()=>{mode=mode==='dark'?'light':'dark';root.setAttribute('data-theme',mode);});})();
+  </script>
+</body>
+</html>

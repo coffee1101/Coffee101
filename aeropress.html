@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AeroPress – Coffee101</title>
+  <meta name="description" content="Coffee101's beginner-friendly AeroPress guide: what it is, why it is such a good starting point, a simple recipe, how to refine the brew, and common mistakes to avoid." />
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&f[]=boska@400,500,700&display=swap" rel="stylesheet">
+  <style>
+    :root,[data-theme="light"]{--text-xs:clamp(.75rem,.7rem + .25vw,.875rem);--text-sm:clamp(.875rem,.8rem + .35vw,1rem);--text-base:clamp(1rem,.95rem + .25vw,1.125rem);--text-lg:clamp(1.125rem,1rem + .75vw,1.5rem);--text-xl:clamp(1.5rem,1.2rem + 1.25vw,2.25rem);--text-2xl:clamp(2rem,1.2rem + 2.5vw,3.5rem);--color-bg:#FAF7F2;--color-surface:#F5EFE6;--color-surface-2:#EDE0D0;--color-text:#1C1008;--color-text-muted:#6B5E51;--color-primary:#C07A2A;--color-accent:#F5E6CC;--color-inverse:#FAF7F2;--radius-md:.8rem;--radius-lg:1.1rem;--radius-xl:1.6rem;--shadow-sm:0 2px 8px rgba(25,20,15,.05);--shadow-lg:0 18px 40px rgba(25,20,15,.08);--font-body:'Satoshi',Inter,sans-serif;--font-display:'Boska',Georgia,serif;--content:1180px}
+    [data-theme="dark"]{--color-bg:#1A1410;--color-surface:#221C17;--color-surface-2:#2B231B;--color-text:#EDE0D0;--color-text-muted:#B0A090;--color-primary:#D4933C;--color-accent:#3D2A14;--color-inverse:#1A1410;--shadow-sm:0 2px 8px rgba(0,0,0,.18);--shadow-lg:0 18px 40px rgba(0,0,0,.35)}
+    *,:before,:after{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:var(--font-body);font-size:var(--text-base);line-height:1.72;background:var(--color-bg);color:var(--color-text)}img,svg{display:block;max-width:100%;height:auto}a{text-decoration:none;color:inherit}button{font:inherit}p{max-width:72ch}.container{width:min(calc(100% - 2rem),var(--content));margin-inline:auto}.skip{position:absolute;left:-9999px}.skip:focus{left:1rem;top:1rem;padding:.75rem 1rem;border-radius:var(--radius-md);background:var(--color-primary);color:var(--color-inverse);z-index:1000}
+    header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--color-bg) 86%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid color-mix(in srgb,var(--color-text) 10%,transparent)}.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 0}.brand{display:flex;gap:.85rem;align-items:center}.brand-mark{width:44px;height:44px;padding:9px;border-radius:14px;background:var(--color-accent);color:var(--color-primary)}.brand-name strong{display:block}.brand-name span{font-size:var(--text-xs);letter-spacing:.08em;text-transform:uppercase;color:var(--color-text-muted)}.links{display:flex;gap:1rem;align-items:center;flex-wrap:wrap}.links a{font-size:var(--text-sm);color:var(--color-text-muted)}.theme-toggle{width:44px;height:44px;border-radius:999px;border:1px solid color-mix(in srgb,var(--color-text) 12%,transparent);background:var(--color-surface);color:var(--color-text)}
+    .hero{padding:clamp(3rem,7vw,7rem) 0 2rem}.hero-grid{display:grid;grid-template-columns:1fr 420px;gap:2rem;align-items:center}.eyebrow{display:inline-flex;padding:.45rem .8rem;border-radius:999px;background:var(--color-accent);color:var(--color-primary);font-size:var(--text-xs);font-weight:700;letter-spacing:.06em;text-transform:uppercase}.hero h1{font:500 var(--text-2xl)/.98 var(--font-display);margin:1rem 0 .9rem;max-width:10ch}.hero .dek{font-size:var(--text-lg);color:var(--color-text-muted);max-width:34ch}.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.9rem 1.2rem;border-radius:999px;font-size:var(--text-sm);font-weight:700}.btn-primary{background:var(--color-primary);color:var(--color-inverse)}.btn-secondary{background:var(--color-surface);border:1px solid color-mix(in srgb,var(--color-text) 12%,transparent)}.hero-art{aspect-ratio:1/1;background:radial-gradient(circle at 50% 50%, #f6eee6 0 18%, #d9d2c9 18% 25%, #191919 25% 34%, #f2e8de 34% 45%, transparent 45%), linear-gradient(180deg,var(--color-surface),var(--color-surface-2));border-radius:50%;box-shadow:inset 0 0 0 18px color-mix(in srgb,var(--color-accent) 60%,transparent), var(--shadow-lg)}
+    .overview{padding:0 0 2rem}.grid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:2rem}.card,.toc,.note-box,.faq,.tip-box{background:var(--color-surface);border:1px solid color-mix(in srgb,var(--color-text) 10%,transparent);border-radius:var(--radius-lg);padding:1.15rem;box-shadow:var(--shadow-sm)}.toc{position:sticky;top:6rem}.toc h2,.card h2,.note-box h2,.faq h2,.tip-box h2{margin:0 0 .75rem;font-size:var(--text-lg)}.toc ol,.card ul,.faq ul{margin:0;padding-left:1.15rem;color:var(--color-text-muted)}.toc li+li,.card li+li,.faq li+li{margin-top:.4rem}
+    .sections{padding:1rem 0 4rem}.section{padding:2rem 0;border-top:1px solid color-mix(in srgb,var(--color-text) 8%,transparent)}.section:first-child{border-top:0}.section h2{font:500 var(--text-xl)/1.04 var(--font-display);margin:0 0 .9rem}.step-list{display:grid;gap:1rem;margin-top:1.2rem}.step{background:var(--color-surface);border:1px solid color-mix(in srgb,var(--color-text) 10%,transparent);border-radius:var(--radius-lg);padding:1rem 1.1rem}.step strong{color:var(--color-primary)}.pull{margin:1rem 0 0;padding:1rem 1rem 1rem 1.1rem;border-left:4px solid var(--color-primary);background:color-mix(in srgb,var(--color-accent) 74%,var(--color-surface));border-radius:0 var(--radius-md) var(--radius-md) 0}.two-col{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:1.5rem;align-items:start}.mini-cta{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.85rem 1.2rem;border-radius:999px;background:var(--color-primary);color:var(--color-inverse);font-size:var(--text-sm);font-weight:700}.faq-item{padding:1rem 0;border-top:1px solid color-mix(in srgb,var(--color-text) 8%,transparent)}.faq-item:first-child{border-top:0;padding-top:0}
+    footer{padding:2rem 0 3rem;border-top:1px solid color-mix(in srgb,var(--color-text) 8%,transparent);color:var(--color-text-muted)}
+    @media (max-width: 980px){.hero-grid,.grid,.two-col{grid-template-columns:1fr}.toc{position:static}.links{display:none}}
+  
+    .hero-art{border-radius:var(--radius-xl);overflow:hidden;aspect-ratio:4/3}
+    .hero-art img{width:100%;height:100%;object-fit:contain;display:block}
+    .hero-img-wrap{border-radius:var(--radius-xl);overflow:hidden;margin-bottom:1.25rem;aspect-ratio:4/3}
+    .hero-img-wrap img{width:100%;height:100%;object-fit:contain;display:block}
+    .img-credit{font-size:.7rem;color:var(--color-text-muted);margin-top:.4rem;text-align:right}
+    </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="Coffee101 home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9h10v3a5 5 0 0 1-5 5 5 5 0 0 1-5-5V9Z"></path><path d="M15 11h2a2 2 0 1 1 0 4h-2"></path><path d="M8 4c0 1-1 1.5-1 2.5S8 8 8 9"></path><path d="M11 4c0 1-1 1.5-1 2.5S11 8 11 9"></path></svg></span>
+        <span class="brand-name"><strong>Coffee101</strong><span>Beginner coffee at home</span></span>
+      </a>
+      <nav class="links" aria-label="Primary navigation">
+        <a href="start-here.html">Start here</a>
+        <a href="./what-to-brew.html">What to brew</a>
+        <a href="./how-to-brew.html">How to brew</a>
+        <a href="#recipe">Recipe</a>
+        <a href="#faq">FAQs</a>
+      </nav>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch colour theme">◐</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Original Coffee101 draft from scratch</span>
+          <h1>How to brew great coffee with an AeroPress.</h1>
+          <p class="dek">Small, affordable, portable, and genuinely excellent. The AeroPress is one of the easiest ways to make very good coffee at home without turning your kitchen into a science lab.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#equipment">What you need</a>
+            <a class="btn btn-secondary" href="#steps">Starter method</a>
+          </div>
+        </div>
+        <div class="hero-art"><img src="images/aeropress.jpg" alt="Watercolour illustration of an AeroPress brewing coffee into a glass cup" loading="lazy" width="800" height="800"></div>
+      </div>
+    </section>
+
+    <section class="overview">
+      <div class="container grid">
+        <div class="card" id="equipment">
+          <h2>Why start with an AeroPress?</h2>
+          <p>If you are new to brewing coffee at home, the AeroPress makes a lot of sense. It is forgiving, quick to clean, easy to travel with, and capable of making coffee that is rich, smooth, and surprisingly versatile. It can produce a clean black coffee, a fuller cup that leans towards cafetière territory, and even a short concentrated brew you can use for milk drinks.</p>
+          <p>It is also one of the best brewers for learning. Because it responds clearly to grind size, water temperature, brew time, and dose, it teaches you how coffee works without punishing every small mistake.</p>
+          <ul>
+            <li>An AeroPress with paper filters.</li>
+            <li>Fresh coffee beans.</li>
+            <li>A grinder, ideally burr rather than blade.</li>
+            <li>A kettle, scales, and a timer or phone.</li>
+            <li>A sturdy mug or server.</li>
+          </ul>
+          <div class="pull"><strong>Coffee101 view:</strong> if you want one brewer that is inexpensive, beginner-friendly, and genuinely worth owning, the AeroPress is a very strong candidate.</div>
+        </div>
+        <aside class="toc">
+          <h2>Page guide</h2>
+          <ol>
+            <li><a href="#equipment">Why choose it</a></li>
+            <li><a href="#steps">Simple method</a></li>
+            <li><a href="#recipe">Starter recipe</a></li>
+            <li><a href="#refine">How to improve it</a></li>
+            <li><a href="#faq">FAQs</a></li>
+            <li><a href="#care">Cleaning and care</a></li>
+          </ol>
+        </aside>
+      </div>
+    </section>
+
+    <section class="sections">
+      <div class="container">
+        <article class="section" id="steps">
+          <div class="two-col">
+            <div>
+              <h2>A very simple AeroPress method.</h2>
+              <p>This is not the only way to use an AeroPress, and AeroPress owners can become gloriously inventive about recipes. That said, a beginner does not need seventeen variables and a championship routine. You need one solid method that makes good coffee and teaches you what to notice.</p>
+              <div class="step-list">
+                <div class="step"><strong>Step 1.</strong> Put a paper filter in the cap and rinse it with hot water to remove papery taste and warm the brewer.</div>
+                <div class="step"><strong>Step 2.</strong> Assemble the AeroPress in the standard position and place it on your mug or server.</div>
+                <div class="step"><strong>Step 3.</strong> Add your ground coffee, then start your timer as you pour in the hot water.</div>
+                <div class="step"><strong>Step 4.</strong> Stir gently for a few seconds so all the grounds are saturated.</div>
+                <div class="step"><strong>Step 5.</strong> Insert the plunger, wait briefly, then press slowly and steadily.</div>
+                <div class="step"><strong>Step 6.</strong> Taste the coffee before changing anything. Let the cup tell you what to do next time.</div>
+              </div>
+            </div>
+            <aside class="note-box">
+              <h2>Why this works</h2>
+              <p>The AeroPress is wonderfully forgiving because the brew is short, the pressing is controlled, and the paper filter keeps the cup cleaner than a cafetière. That means fewer muddy flavours and a very approachable learning curve.</p>
+              <div class="pull"><strong>Important:</strong> press gently. Forcing the plunger hard is rarely the secret to a better cup.</div>
+            </aside>
+          </div>
+        </article>
+
+        <article class="section" id="recipe">
+          <div class="two-col">
+            <div>
+              <h2>A starter recipe for one good mug.</h2>
+              <p>Use 15 grams of coffee to 240 grams of water as a simple starting point. Grind the coffee medium-fine, a little finer than most cafetière recipes but not as fine as espresso. Water just off the boil is usually fine for medium to darker roasts; for lighter roasts, hotter water often helps the coffee open up.</p>
+              <p>Pour the water in, stir for about 10 seconds, insert the plunger, wait until around 1 minute, then press slowly for 20 to 30 seconds. You should end up with a cup that is smooth, sweet, and full enough to feel satisfying without becoming heavy.</p>
+              <div class="pull"><strong>Top tip:</strong> start with a recipe you can actually remember. Brewing gets easier when you are not constantly checking a complicated list of instructions.</div>
+            </div>
+            <aside class="note-box">
+              <h2>What sort of coffee suits it?</h2>
+              <p>The AeroPress is flexible enough for almost anything, but it is especially kind to medium and medium-dark coffees when you are starting out. Those coffees often give you sweetness, body, and chocolate-or-caramel notes more easily, which can be encouraging when you are still learning.</p>
+              <p><a class="mini-cta" href="./what-to-brew.html">Read what to brew</a></p>
+            </aside>
+          </div>
+        </article>
+
+        <article class="section" id="refine">
+          <div class="two-col">
+            <div>
+              <h2>How to improve the brew.</h2>
+              <p>Once the basic recipe is working, start changing one thing at a time. If the coffee tastes sour, thin, or oddly sharp, make the grind a little finer or extend the contact time slightly. If it tastes bitter, harsh, or overly heavy, try a slightly coarser grind or a shorter brew.</p>
+              <p>You can also play with strength. More coffee for the same water gives a heavier, more concentrated cup. Less coffee gives a lighter cup, though if you reduce it too far you may end up with something a little sad and underpowered.</p>
+              <div class="pull"><strong>Coffee101 principle:</strong> brew, taste, adjust, repeat. The AeroPress rewards calm, simple changes more than dramatic ones.</div>
+            </div>
+            <aside class="tip-box">
+              <h2>Three useful adjustment ideas</h2>
+              <ul>
+                <li>Finer grind = more extraction, more intensity.</li>
+                <li>Coarser grind = less extraction, lighter body.</li>
+                <li>Longer contact time = fuller, deeper cup.</li>
+              </ul>
+              <p><a class="mini-cta" href="./tasting-coffee.html">Learn to taste coffee</a></p>
+            </aside>
+          </div>
+        </article>
+
+        <article class="section" id="faq">
+          <h2>AeroPress brewing FAQs.</h2>
+          <div class="faq">
+            <div class="faq-item"><strong>Should I use the inverted method?</strong><p>You can, but you do not need to begin there. The standard method is simpler and already makes excellent coffee.</p></div>
+            <div class="faq-item"><strong>What if the coffee tastes weak?</strong><p>Use a little more coffee, grind slightly finer, or brew for a little longer before pressing.</p></div>
+            <div class="faq-item"><strong>What if it tastes bitter?</strong><p>Try a slightly coarser grind, a shorter brew, or a gentler press.</p></div>
+            <div class="faq-item"><strong>Can it make milk drinks?</strong><p>Yes, in a limited sort of way. It can make a short, strong concentrate that works surprisingly well with milk, even though it is not true espresso.</p></div>
+            <div class="faq-item"><strong>Is it good for travel?</strong><p>Very. It is light, durable, compact, and easy to clean, which is one reason so many people love it.</p></div>
+          </div>
+        </article>
+
+        <article class="section" id="care">
+          <h2>Cleaning and care.</h2>
+          <p>The AeroPress is refreshingly low-drama. Unscrew the cap, pop out the compacted coffee puck and filter, rinse the rubber seal and chamber, and leave everything to dry. It takes well under a minute, which is part of its charm.</p>
+          <p>Every so often, give it a more thorough wash with warm soapy water and check that the seal remains in good condition. Treated reasonably well, it should last a long time.</p>
+          <div class="pull"><strong>Final word:</strong> the AeroPress is one of the best answers to the question, “What should I buy first if I want better coffee at home without fuss?”</div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>AeroPress page drafted from scratch in the Coffee101 editorial voice and built as an HTML page for the growing site. [cite:1][cite:2]</p>
+    </div>
+  </footer>
+
+  <script>
+    (function(){const btn=document.querySelector('[data-theme-toggle]');const root=document.documentElement;let mode=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';root.setAttribute('data-theme',mode);btn.addEventListener('click',()=>{mode=mode==='dark'?'light':'dark';root.setAttribute('data-theme',mode);});})();
+  </script>
+</body>
+</html>
